@@ -1,0 +1,9 @@
+VisioLift floor-plan sources
+
+1) University Library Level 1
+   - Official public floor map: https://library.cuhk.edu.cn/zh-hans/floor-maps
+   - File served in app: library-elevator.jpg (resized Level 1 map, no extra pins)
+
+Notes:
+- Maps are for wayfinding reference only, not live navigation.
+- Only the University Library currently includes a floor plan in the UI.

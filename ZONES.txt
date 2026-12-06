@@ -1,0 +1,23 @@
+VisioLift campus zone mapping (CUHK-Shenzhen)
+
+上园 / Upper campus
+  - 思廷书院 B 栋 (muse-b) — Muse College sits on the upper campus slope.
+
+中园 / Middle campus
+  - (empty for now — zone chip kept in the Decide picker)
+
+下园 / Lower campus
+  - 逸夫书院 F 栋 (shaw-f) — Shaw College, lower campus.
+  - 逸夫书院 C 栋 (shaw-c) — Shaw College, lower campus.
+  - 道远楼 (daoyuan) — Daoyuan Building, lower campus.
+  - 教学楼 B (tb) — Teaching Building B (remapped to lower campus).
+  - 大学图书馆 (library) — University Library (remapped to lower campus).
+
+常用电梯 shortcuts (Decide tab)
+  - 逸夫 C (shaw-c)
+  - 图书馆 (library)
+  - 教学楼 B (tb)
+
+Notes
+  - User-added elevators default to 下园 / lower for the zone picker.
+  - Labels in the UI follow this table; status cards still show zoneZh / zoneEn.

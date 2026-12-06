@@ -1,0 +1,14 @@
+VisioLift university identity assets
+
+cuhksz-crest.png
+  - Crest cropped from the official CUHK website header logo lockup:
+    https://www.cuhk.edu.hk/english/images/cuhk_logo_2x.png
+  - CUHK-Shenzhen uses the same phoenix crest (紫金凤凰) as CUHK;
+    see https://www.cuhk.edu.cn/en/page/4987 (Emblem & Motto).
+  - Used here only to identify CUHK-Shenzhen in a student competition demo;
+    name, crest, and trademarks remain property of the University.
+
+cuhk-crest.png / cuhksz-logo.jpg
+  - Full downloaded public header assets kept for provenance
+    (cuhksz-logo.jpg from https://www.cuhk.edu.hk/english/images/others/cuhk-sz-logo-2023.jpg).
+  - App UI uses cuhksz-crest.png + short bilingual text, not the full banner photo.
