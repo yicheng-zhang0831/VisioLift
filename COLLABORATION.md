@@ -10,7 +10,7 @@ Dated human–AI iterations. Chinese + English.
 
 ---
 
-## 2025-12-05
+## 2026-12-05
 
 ### 中文
 

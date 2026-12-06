@@ -20,30 +20,31 @@
 
 ### 怎么使用
 
-1. 进入文件夹 `visiolift`。
-2. 用静态服务器打开（本机常用）：
+**线上演示：** https://yicheng-zhang0831.github.io/VisioLift/
+
+1. 也可进入文件夹 `visiolift`，用静态服务器本地打开：
    ```bash
    python -m http.server 8877 --bind 127.0.0.1
    ```
-3. 浏览器访问：`http://127.0.0.1:8877/`  
-   （若页面像旧版，在地址后加 `?v=16` 等缓存参数强制刷新。）
-4. 右上角可切换 **中文 / EN**。
+2. 本地访问：`http://127.0.0.1:8877/`（若页面像旧版，在地址后加 `?v=…` 强制刷新。）
+3. 右上角可切换 **中文 / EN**。
 
 **做决定**
 - 先选园区（上园 / 中园 / 下园），再选楼栋；或点「常用电梯」快捷（逸夫 C、图书馆、教学楼 B）。
 - 调起点 / 终点楼层；选择 **常规** 或 **紧急** 模式。
 - 查看建议与两侧估算时间。
+- 若该楼在「电梯情况」中为满员（含大厅报况「满员」、演示还可乘为 0，或演示显示可能满员），做决定会**优先建议走楼梯**（勾选「不方便爬楼梯」除外，仍建议等电梯）。
 
 **电梯情况**
 - 浏览各楼演示人数、载重、大约还可乘、将停楼层。
-- 大厅报况（较空 / 正常 / 满员）只改**本机**演示数据。
+- 大厅报况（较空 / 正常 / 满员）只改**本机**演示数据，并与「做决定」共用该楼的满员判断。
 - 图书馆可「查看平面图」。
 - 「增加电梯」：填写楼栋、园区、层数与基本信息，保存到本机 `localStorage`。
 - 本机添加的电梯可在详情底部「删除电梯」（需确认）。内置楼栋不可删。
 
-### 关键说明（请软读）
+### 演示说明（请软读）
 
-「电梯情况」里的人数、载重、还可乘人数与轿厢楼层为**演示数据**，会随时间变化，用于先看清界面；**不**声称来自摄像头或实时传感器。大厅报况可在本机微调。之后若条件允许，可探索轿厢画面 + AI 估拥挤程度；本版先用演示数据与报况试交互。
+「电梯情况」里的人数、载重、还可乘人数与轿厢楼层为**演示数据**，会随时间变化，用于先看清界面；**不**声称来自摄像头或实时传感器。大厅报况可在本机微调。满员状态会影响到「做决定」的楼梯 / 电梯建议（见上）。之后若条件允许，可探索轿厢画面 + AI 估拥挤程度；本版先用演示数据与报况试交互。
 
 ### 模式与园区
 
@@ -88,20 +89,21 @@ Elevators at CUHK-Shenzhen are often slow and crowded. Students walk to the lobb
 
 ### How to use
 
-1. Open the `visiolift` folder.
-2. Serve statically (typical local command):
+**Live demo:** https://yicheng-zhang0831.github.io/VisioLift/
+
+1. Or open the `visiolift` folder and serve locally:
    ```bash
    python -m http.server 8877 --bind 127.0.0.1
    ```
-3. Visit `http://127.0.0.1:8877/` (append `?v=…` if the browser shows a stale cache).
-4. Toggle **中文 / EN** in the header.
+2. Local URL: `http://127.0.0.1:8877/` (append `?v=…` if the browser shows a stale cache).
+3. Toggle **中文 / EN** in the header.
 
-**Decide** — pick a campus zone, then a building (or use Frequent shortcuts); set floors; choose **Normal** or **Emergency**; read the suggestion.  
-**Cabins** — demo load / remaining space; lobby report nudges local demo only; Library floor plan; **Add elevator** saves on-device; custom entries can be deleted with confirm.
+**Decide** — pick a campus zone, then a building (or use Frequent shortcuts); set floors; choose **Normal** or **Emergency**; read the suggestion. If that building is **full** under Cabins (lobby report “Full”, remaining seats 0, or demo “likely full”), Decide **prefers the stairs** (unless mobility skips stairs, in which case it still recommends the elevator).  
+**Cabins** — demo load / remaining space; lobby report nudges local demo only and shares fullness with Decide; Library floor plan; **Add elevator** saves on-device; custom entries can be deleted with confirm.
 
 ### Soft demo note
 
-Cabin count, load, remaining space, and car floor are **demo data** for the interface. This build does not claim live cameras or sensors. Lobby reports adjust numbers on this device only.
+Cabin count, load, remaining space, and car floor are **demo data** for the interface. This build does not claim live cameras or sensors. Lobby reports adjust numbers on this device only. Fullness also feeds into the Decide recommendation (see above).
 
 ### Modes & zones
 
