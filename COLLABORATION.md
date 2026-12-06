@@ -14,15 +14,15 @@ Dated human–AI iterations. Chinese + English.
 
 ### 中文
 
-- **选题：** 张亦成提出校园电梯慢、易满员、位置不清的痛点；参考本人相关课程论文思路，但**产品文案不提及论文**。
-- **方案：** 与 Cursor Agent 讨论可行范围——完整摄像头 + AI 满员识别当晚做不到，改为「做决定估算 + 演示轿厢界面」，并为后续摄像头方案留软性 foreshadow。
-- **交付：** 第一版静态网页（HTML / CSS / JS）、中英双语、本地可开。
+- **选题：** 张亦成提出校园电梯慢、易满员、位置不清的痛点，确定做出发前的楼梯 / 电梯决策助手。
+- **方案：** 与 Cursor Agent 一起落地「做决定」时间估算 +「电梯情况」演示轿厢界面，中英双语。
+- **交付：** 第一版静态网页（HTML / CSS / JS），本地可开。
 
 ### English
 
-- **Topic:** Yicheng framed the campus elevator problem (slow, full, hard to find). Course paper used as private reference only — **not cited in the product UI**.
-- **Scope:** Agreed with Cursor that full camera + AI crowding was out of reach for the deadline; shipped decide-estimate + demo cabin UI, with soft future-facing copy.
-- **Ship:** First static bilingual web build.
+- **Topic:** Yicheng framed the campus elevator problem (slow, full, hard to find) and scoped a before-you-walk stairs-vs-elevator helper.
+- **Scope:** With Cursor, shipped Decide time estimates plus a Cabins demo UI, bilingual from the start.
+- **Ship:** First static web build (HTML / CSS / JS), runnable locally.
 
 ---
 
@@ -32,8 +32,8 @@ Dated human–AI iterations. Chinese + English.
 
 - 本地静态服务与端口排查（避开冲突，固定试用 `127.0.0.1:8877` + 缓存参数）。
 - 楼栋命名与层数贴合港中深：逸夫 C / F、思廷 B 等；书院约 10 层，教学楼 / 图书馆 / 道远约 6 层。
-- **软化演示文案：** 不写「没有摄像头 / 没有传感器」等硬否定；标明演示数据 + 本机大厅报况。
-- 增加「大约还可乘」、大厅报况按钮；About 中写清可探索的后续方向。
+- **演示文案：** 标明轿厢人数 / 载重等为演示数据，并支持本机大厅报况微调。
+- 增加「大约还可乘」、大厅报况按钮；完善 About 说明。
 - **实地校准：** 图书馆 1→6 楼梯 / 电梯计时，写入 `ASSUMPTIONS`。
 - 常规模式阈值按试用体感调整（约 30 秒内偏电梯）。
 
@@ -41,7 +41,7 @@ Dated human–AI iterations. Chinese + English.
 
 - Local static serving and port fixes (`127.0.0.1:8877` + cache-bust).
 - Building names / max floors aligned to CUHK-SZ.
-- Softened demo copy (no hard “no camera / no sensors”); lobby report + remaining capacity.
+- Demo copy labels cabin count / load as demo data; lobby report + remaining capacity.
 - Field calibration from Library 1F→6F into `ASSUMPTIONS`.
 - Normal-mode effort margin tuned from tryouts (~30s prefer elevator).
 

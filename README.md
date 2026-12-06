@@ -44,7 +44,7 @@
 
 ### 演示说明（请软读）
 
-「电梯情况」里的人数、载重、还可乘人数与轿厢楼层为**演示数据**，会随时间变化，用于先看清界面；**不**声称来自摄像头或实时传感器。大厅报况可在本机微调。满员状态会影响到「做决定」的楼梯 / 电梯建议（见上）。之后若条件允许，可探索轿厢画面 + AI 估拥挤程度；本版先用演示数据与报况试交互。
+「电梯情况」里的人数、载重、还可乘人数与轿厢楼层为**演示数据**，会随时间变化，用于先看清界面。大厅报况可在本机微调。满员状态会影响到「做决定」的楼梯 / 电梯建议（见上）。
 
 ### 模式与园区
 
@@ -103,7 +103,7 @@ Elevators at CUHK-Shenzhen are often slow and crowded. Students walk to the lobb
 
 ### Soft demo note
 
-Cabin count, load, remaining space, and car floor are **demo data** for the interface. This build does not claim live cameras or sensors. Lobby reports adjust numbers on this device only. Fullness also feeds into the Decide recommendation (see above).
+Cabin count, load, remaining space, and car floor are **demo data** for the interface. Lobby reports adjust numbers on this device only. Fullness also feeds into the Decide recommendation (see above).
 
 ### Modes & zones
 
